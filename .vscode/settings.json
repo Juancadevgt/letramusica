@@ -1,0 +1,5 @@
+{
+    "python.defaultInterpreterPath": "py",
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "files.encoding": "utf8"
+}

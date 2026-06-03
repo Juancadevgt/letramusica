@@ -1,0 +1,60 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "LetraMusica: YouTube URL",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/player.py",
+            "console": "integratedTerminal",
+            "args": [
+                "https://www.youtube.com/watch?v=kJQP7kiw5Fk"
+            ]
+        },
+        {
+            "name": "LetraMusica: Buscar en YouTube",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/player.py",
+            "console": "integratedTerminal",
+            "args": [
+                "--search",
+                "bad bunny monaco"
+            ]
+        },
+        {
+            "name": "LetraMusica: Archivo MP3 local",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/player.py",
+            "console": "integratedTerminal",
+            "args": [
+                "${input:mp3path}"
+            ]
+        },
+        {
+            "name": "LetraMusica: MP3 + LRC manual",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/player.py",
+            "console": "integratedTerminal",
+            "args": [
+                "${input:mp3path}",
+                "--lrc",
+                "${input:lrcpath}"
+            ]
+        }
+    ],
+    "inputs": [
+        {
+            "id": "mp3path",
+            "type": "promptString",
+            "description": "Ruta del archivo MP3"
+        },
+        {
+            "id": "lrcpath",
+            "type": "promptString",
+            "description": "Ruta del archivo .lrc"
+        }
+    ]
+}
